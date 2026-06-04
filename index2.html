@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образование онлайн в Нижнем Новгороде</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Кастомные стили поверх Bootstrap -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <!-- ==================== ШАПКА ==================== -->
+    <header class="header">
+        <div class="container">
+ 
+            <!-- Верхняя строка шапки -->
+            <div class="row align-items-center gx-3 pb-3 border-bottom">
+                <!-- Логотип -->
+                <div class="col-auto">
+                    <div class="logo">
+                        <img src="img/logo.png" alt="Логотип Образование Онлайн">
+                    </div>
+                </div>
+ 
+                <!-- Правая группа: соцсети + контакт + кнопка -->
+                <div class="col d-flex align-items-center justify-content-end gap-4 flex-wrap">
+                    <!-- Соцсети -->
+                    <div class="d-flex gap-2 social-links">
+                        <a href="#" class="social-item"><img src="icon/VK.png" alt="ВКонтакте"></a>
+                        <a href="#" class="social-item"><img src="icon/Instagram.png" alt="Instagram"></a>
+                        <a href="#" class="social-item"><img src="icon/WhatsApp.png" alt="WhatsApp"></a>
+                    </div>
+ 
+                    <!-- Аватар + телефон -->
+                    <div class="d-flex align-items-center gap-2 header-contacts">
+                        <div class="avatar-container">
+                            <img src="icon/manager.png" alt="Менеджер" class="user-avatar">
+                        </div>
+                        <a href="tel:+79023113664" class="phone-link">+7 (902) 311 36 64</a>
+                    </div>
+ 
+                    <!-- Кнопка -->
+                    <button class="btn-submit">ПОДАТЬ ДОКУМЕНТЫ</button>
+                </div>
+            </div>
+ 
+            <!-- Навигация -->
+            <nav class="header-nav d-flex flex-wrap gap-2 pt-3">
+                <a href="#" class="nav-tag">Направления</a>
+                <a href="#" class="nav-tag">Вузы</a>
+                <a href="#" class="nav-tag">Колледжи</a>
+                <a href="#" class="nav-tag">Профессии</a>
+                <a href="#" class="nav-tag">Отзывы</a>
+                <a href="#" class="nav-tag">Вопрос-ответ</a>
+                <a href="#" class="nav-tag">Как поступить</a>
+                <a href="#" class="nav-tag">Учебным заведениям</a>
+                <a href="#" class="nav-tag">Контакты</a>
+                <a href="#" class="nav-tag nav-tag-more">Ещё</a>
+            </nav>
+ 
+        </div>
+    </header>
+ 
+    <!-- ==================== MAIN ==================== -->
+    <main>
+ 
+        <!-- ~ ~ ~ HERO ~ ~ ~ -->
+        <section class="hero-section pt-4">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+ 
+                    <!-- Баннер -->
+                    <div class="col-12 col-lg-7">
+                        <div class="hero-banner h-100">
+                            <button class="share-btn">
+                                <img src="icon/share.png" alt="Поделиться">
+                            </button>
+                            <h1 class="hero-title">Образование онлайн в Нижнем Новгороде</h1>
+                            <p class="hero-description">
+                                Мы — единая приёмная комиссия вузов и колледжей по дистанционным программам обучения
+                            </p>
+                            <div class="hero-features d-flex flex-wrap gap-3">
+                                <span>• от 12 500 ₽ семестр</span>
+                                <span>• от 2,5 лет</span>
+                                <span>• 100% онлайн</span>
+                            </div>
+                            <div class="city-photo-wrapper">
+                                <img src="img/lowerNovgorod.png" alt="Нижний Новгород" class="city-photo">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- Форма-квиз -->
+                    <div class="col-12 col-lg-5">
+                        <div class="hero-form-card h-100 d-flex flex-column">
+                            <div class="form-progress-steps d-flex gap-2 mb-4">
+                                <span class="step-line active"></span>
+                                <span class="step-line"></span>
+                                <span class="step-line"></span>
+                            </div>
+ 
+                            <div class="form-header d-flex justify-content-between align-items-center mb-4">
+                                <h2>Подобрать обучение</h2>
+                                <span class="form-steps">1/3</span>
+                            </div>
+ 
+                            <form class="quiz-form d-flex flex-column flex-grow-1">
+                                <label class="form-question">Какое у Вас образование?</label>
+ 
+                                <div class="options-container d-flex flex-column gap-2 mb-4">
+                                    <div class="options-row d-flex flex-wrap gap-2">
+                                        <button type="button" class="option-btn">9 классов</button>
+                                        <button type="button" class="option-btn">11 классов</button>
+                                    </div>
+                                    <div class="options-row d-flex flex-wrap gap-2">
+                                        <button type="button" class="option-btn">Училище</button>
+                                        <button type="button" class="option-btn">Колледж</button>
+                                        <button type="button" class="option-btn">Техникум</button>
+                                    </div>
+                                    <div class="options-row d-flex flex-wrap gap-2">
+                                        <button type="button" class="option-btn">Неоконченное высшее</button>
+                                        <button type="button" class="option-btn">Высшее</button>
+                                    </div>
+                                </div>
+ 
+                                <button type="submit" class="form-submit-btn mt-auto" disabled>Отправить заявку</button>
+                            </form>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ ПАРТНЕРЫ ~ ~ ~ -->
+        <section class="partners-section mt-5">
+            <h2 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;">Наши партнёры</h2>
+            <div class="container">
+                <div class="partners-track row g-4 align-items-center justify-content-between">
+                    <div class="col partner-item"><img src="img/partner-1.png" alt="Московский университет им. С.Ю. Витте"></div>
+                    <div class="col partner-item"><img src="img/partner-2.png" alt="Партнер 2"></div>
+                    <div class="col partner-item"><img src="img/partner-3.png" alt="МЭИ"></div>
+                    <div class="col partner-item"><img src="img/partner-4.png" alt="ММУ"></div>
+                    <div class="col partner-item"><img src="img/partner-5.png" alt="ММА"></div>
+                    <div class="col partner-item"><img src="img/partner-6.png" alt="ММУ 2"></div>
+                    <div class="col partner-item"><img src="img/partner-7.png" alt="ММА 2"></div>
+                    <div class="col partner-item"><img src="img/partner-8.png" alt="Московская академия предпринимательства"></div>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ НАПРАВЛЕНИЯ ~ ~ ~ -->
+        <section class="directions-section mt-5">
+            <div class="container">
+                <h2 class="directions-main-title">Направления</h2>
+ 
+                <div class="directions-tabs d-flex gap-4">
+                    <button class="tab-btn active">Высшее <span class="tab-count">14</span></button>
+                    <button class="tab-btn">Среднее <span class="tab-count">9</span></button>
+                    <button class="tab-btn">ДПО <span class="tab-count">36</span></button>
+                </div>
+ 
+                <div class="row g-4 directions-grid mt-0">
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-tourism h-100">
+                            <h3 class="card-title">Туризм</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/turizm.png" alt="Иконка Туризм" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-law h-100">
+                            <h3 class="card-title">Юриспруденция</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/Yrisprydencia.png" alt="Иконка Юриспруденция" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-economics h-100">
+                            <h3 class="card-title">Экономика</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/Economika.png" alt="Иконка Экономика" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-journalism h-100">
+                            <h3 class="card-title">Журналистика</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/Zhurnalistika.png" alt="Иконка Журналистика" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-optics h-100">
+                            <h3 class="card-title">Медицинская оптика</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/Medoptica.png" alt="Иконка Медицинская оптика" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="direction-card card-pr h-100">
+                            <h3 class="card-title">Реклама и связи<br>с общественностью</h3>
+                            <ul class="card-features">
+                                <li>от 12 500 ₽ семестр</li>
+                                <li>от 2,5 лет</li>
+                            </ul>
+                            <div class="card-footer mt-auto">
+                                <span class="consultation-badge">... Консультация</span>
+                                <img src="icon/Reclamaisvyaz.png" alt="Иконка Реклама" class="direction-icon">
+                            </div>
+                        </div>
+                    </div>
+ 
+                </div>
+ 
+                <button class="load-more-directions w-100 mt-4">ПОКАЗАТЬ ЕЩЁ 24 НАПРАВЛЕНИЯ &nbsp; ❯</button>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ ДИПЛОМ ~ ~ ~ -->
+        <section class="diploma-section py-5 mt-4">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="diploma-info d-flex flex-column gap-4">
+                            <h2 class="diploma-title">Вы получите — диплом гособразца</h2>
+                            <p class="diploma-description">
+                                Все наши учебные заведения-партнёры имеют госаккредитацию, а дипломы заносятся в федеральный реестр.
+                            </p>
+                            <div class="diploma-tabs d-flex gap-5">
+                                <button class="diploma-tab-btn active">Высшее</button>
+                                <button class="diploma-tab-btn">Среднее</button>
+                                <button class="diploma-tab-btn">ДПО</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="diploma-preview d-flex justify-content-center">
+                            <img src="img/diplomspec.png" alt="Образец диплома государственного образца" class="diploma-img w-100">
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ ОТЗЫВЫ (CSS-слайдер) ~ ~ ~ -->
+        <section class="reviews-section mt-5">
+            <div class="container">
+ 
+                <input type="radio" name="rev-slider" id="rev-1" class="slider-state-input" checked>
+                <input type="radio" name="rev-slider" id="rev-2" class="slider-state-input">
+                <input type="radio" name="rev-slider" id="rev-3" class="slider-state-input">
+                <input type="radio" name="rev-slider" id="rev-4" class="slider-state-input">
+ 
+                <div class="reviews-header d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="reviews-title">Отзывы реальных студентов</h2>
+ 
+                    <div class="custom-slider-controls">
+                        <div class="arrows-set set-1">
+                            <label for="rev-4" class="custom-arrow-btn">←</label>
+                            <div class="slider-progress-container"><div class="slider-progress-line"></div></div>
+                            <label for="rev-2" class="custom-arrow-btn">→</label>
+                        </div>
+                        <div class="arrows-set set-2">
+                            <label for="rev-1" class="custom-arrow-btn">←</label>
+                            <div class="slider-progress-container"><div class="slider-progress-line"></div></div>
+                            <label for="rev-3" class="custom-arrow-btn">→</label>
+                        </div>
+                        <div class="arrows-set set-3">
+                            <label for="rev-2" class="custom-arrow-btn">←</label>
+                            <div class="slider-progress-container"><div class="slider-progress-line"></div></div>
+                            <label for="rev-4" class="custom-arrow-btn">→</label>
+                        </div>
+                        <div class="arrows-set set-4">
+                            <label for="rev-3" class="custom-arrow-btn">←</label>
+                            <div class="slider-progress-container"><div class="slider-progress-line"></div></div>
+                            <label for="rev-1" class="custom-arrow-btn">→</label>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="reviews-slider-viewport">
+                    <div class="reviews-slider-track">
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Рассказать могу много, но это будет субъективный рассказ, потому что я учился на профиле, который все почему-то обходят) Ты собираешься поступать на бакалавриат или уже в магистратуру?</p>
+                                <p>Вообще не было ощущения, что тебе просто дали доступ к материалу и ты сидишь один дома и просто самостоятельно все изучаешь. Спринты, дедлайны...</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/AntonPabalovec.png" alt="Антон Пабаловец" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Антон Пабаловец</h3>
+                                    <p>Московский экономический институт</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Мне за время учебы удалось почувствовать себя сотрудником на удаленке. Отпуск в Таиланде совпал со вторым сборным проектом. Ох эта атмосфера! Бассейн, солнце, манго, ноутбук с проектом, Марина Левушкина, напоминающая о дедлайне)))!</p>
+                                <p>Вспоминаю это все с восторгом! Оказалось, работать на удаленке не так то и просто!</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/AlexNikonorov.png" alt="Александр Никоноров" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Александр Никоноров</h3>
+                                    <p>Тульский государственный университет</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Долго выбирал вуз, остановился на МЭИ и не пожалел. Формат личного кабинета интуитивный, лекции можно слушать хоть с телефона по пути на работу. Экзамены в виде тестов, сдавать комфортно.</p>
+                                <p>Рекомендую тем, кто ценит свое время и не хочет тратить его на поездки на сессии.</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/IgorVoronov.png" alt="Игорь Воронов" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Игорь Воронов</h3>
+                                    <p>Московский экономический институт</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Учусь на направлении "Юриспруденция". Дистанционка очень спасает, так как я параллельно работаю помощником юриста. Весь материал разложен по полочкам, кураторы всегда на связи.</p>
+                                <p>Сессию закрываю вовремя, никаких очередей и нервотрепки, как в обычных вузах.</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/VasiliiSkvorcov.png" alt="Василий Скворцов" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Василий Скворцов</h3>
+                                    <p>Московский экономический институт</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Поступала на Дизайн, очень переживала, как можно учиться творческой профессии онлайн. Оказалось — очень даже можно! Практические задания проверяют практикующие специалисты, дают развернутый фидбек.</p>
+                                <p>В итоге собрала отличное портфолио прямо во время обучения.</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/EkaterinaKlimova.png" alt="Екатерина Климова" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Екатерина Климова</h3>
+                                    <p>Московская международная академия</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                        <div class="review-card">
+                            <div class="review-bubble">
+                                <p>Перевелся сюда из обычного регионального вуза на третьем курсе и ни разу не пожалел. Больше никаких скучных лекций под диктовку. Учишься в своем темпе, когда удобно.</p>
+                                <p>Диплом выдают точно такой же, государственного образца, без указания формы обучения.</p>
+                            </div>
+                            <div class="review-author-row d-flex align-items-center gap-3 mb-3">
+                                <div class="author-avatar-block">
+                                    <img src="icon/DmitriStepanov.png" alt="Дмитрий Степанов" class="author-img">
+                                    <div class="vk-mini-icon"></div>
+                                </div>
+                                <div class="author-meta">
+                                    <h3 style="margin:0; font-size:inherit;">Дмитрий Степанов</h3>
+                                    <p>Университет имени С.Ю. Витте</p>
+                                </div>
+                            </div>
+                            <button class="vk-write-btn">... Написать в VK</button>
+                        </div>
+ 
+                    </div>
+                </div>
+ 
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ ПОСТУПЛЕНИЕ ~ ~ ~ -->
+        <section class="admissions-section py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="admissions-content">
+                            <h1 class="admissions-title">Поступайте — быстро и без нервов</h1>
+                            <p class="admissions-description">
+                                Вступительные по результатам ЕГЭ или онлайн-тестам. Ведём набор круглый год.
+                            </p>
+                            <a href="#" class="admissions-btn">Схема поступления</a>
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="admissions-image-wrapper">
+                            <img src="img/bumagiobrazovania.png" alt="Схема поступления" class="admissions-image w-100">
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ ГИБКОСТЬ ОБУЧЕНИЯ ~ ~ ~ -->
+        <section class="flexibility-section py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="flexibility-image-wrapper">
+                            <img src="img/obrazovanietelefon.png" alt="Обучение со смартфона" class="flexibility-image w-100">
+                        </div>
+                    </div>
+ 
+                    <div class="col-12 col-lg-6">
+                        <div class="flexibility-content">
+                            <h2 class="flexibility-title">Учитесь — где и когда хотите</h2>
+                            <p class="flexibility-description">
+                                Учёба полностью онлайн: от вступительных тестов до самой защиты. Для занятий достаточно смартфона, планшета или ноутбука.
+                            </p>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ~ ~ ~ FAQ ~ ~ ~ -->
+        <section class="faq-section py-5">
+            <div class="container">
+                <div class="row gx-5 faq-header pb-4 mb-2 align-items-end">
+                    <div class="col-12 col-md-6">
+                        <h2 class="faq-title">Вопрос-ответ:</h2>
+                    </div>
+                    <div class="col-12 col-md-6 text-md-end">
+                        <p class="faq-subtitle">Мы отобрали вопросы, которые задают<br>нашим менеджерам каждый день</p>
+                    </div>
+                </div>
+ 
+                <div class="faq-accordion">
+ 
+                    <details class="faq-item">
+                        <summary class="faq-summary">
+                            <span class="faq-question">Где учиться по удаленной специальности?</span>
+                            <span class="faq-icon"></span>
+                        </summary>
+                        <div class="faq-content">
+                            <p>Вы можете учиться в любом из наших вузов-партнеров. Обучение проходит полностью дистанционно через личный кабинет студента, где доступны все лекции, вебинары и практические задания.</p>
+                        </div>
+                    </details>
+ 
+                    <details class="faq-item">
+                        <summary class="faq-summary">
+                            <span class="faq-question">Как проходит дистанционное обучение?</span>
+                            <span class="faq-icon"></span>
+                        </summary>
+                        <div class="faq-content">
+                            <p>Вам предоставляется доступ к образовательной платформе. Вы изучаете материалы в удобное время, выполняете промежуточные тесты и практические работы. За каждым студентом закрепляется куратор, который помогает решать организационные вопросы.</p>
+                        </div>
+                    </details>
+ 
+                    <details class="faq-item">
+                        <summary class="faq-summary">
+                            <span class="faq-question">Какой документ об образовании выдается после дистанционной учебы в колледже или вузе?</span>
+                            <span class="faq-icon"></span>
+                        </summary>
+                        <div class="faq-content">
+                            <p>Вы получаете официальный диплом государственного образца. В самом дипломе форма обучения (дистанционная/заочная) не указывается — он точно такой же, как у студентов очного отделения.</p>
+                        </div>
+                    </details>
+ 
+                    <details class="faq-item">
+                        <summary class="faq-summary">
+                            <span class="faq-question">Я решил поступать. Что дальше делать?</span>
+                            <span class="faq-icon"></span>
+                        </summary>
+                        <div class="faq-content">
+                            <p>Нажмите на кнопку «Схема поступления» или оставьте заявку на консультацию. Наш менеджер свяжется с вами, поможет собрать необходимый пакет документов (паспорт, аттестат или диплом предыдущего образования, фотографии) и проведет через все этапы зачисления.</p>
+                        </div>
+                    </details>
+ 
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <!-- ==================== ФУТЕР ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+ 
+            <!-- Белая карточка обратной связи -->
+            <div class="footer-form-card">
+                <div class="row g-4 footer-form">
+ 
+                    <!-- Колонка: заголовок + менеджер -->
+                    <div class="col-12 col-md-3 form-col-info">
+                        <h2 class="form-card-title">Ещё<br>вопросы?</h2>
+                        <p class="form-card-subtitle">Задайте их и наш менеджер свяжется с Вами в течение 15 минут</p>
+                        <div class="form-manager d-flex align-items-center gap-3">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=100&auto=format&fit=crop" alt="Анастасия" class="manager-avatar">
+                            <p class="manager-text">Вам ответит Анастасия — Ваш персональный менеджер</p>
+                        </div>
+                    </div>
+ 
+                    <!-- Колонка: поля ввода -->
+                    <div class="col-12 col-md-5 form-col-inputs d-flex flex-column gap-3">
+                        <div class="form-group d-flex flex-column gap-2">
+                            <label class="form-label">Как Вас зовут?</label>
+                            <input type="text" class="form-input" placeholder="Иванов Иван" required>
+                        </div>
+                        <div class="form-group d-flex flex-column gap-2">
+                            <label class="form-label">Ваш телефон</label>
+                            <input type="tel" class="form-input" placeholder="+7 (000) 000 00 00" required>
+                        </div>
+                        <p class="form-agreement">
+                            Нажимая кнопку "Задать вопрос", Вы соглашаетесь с <a href="#" class="form-agreement-link">условиями обработки персональных данных</a>
+                        </p>
+                    </div>
+ 
+                    <!-- Колонка: textarea + кнопка -->
+                    <div class="col-12 col-md-4 form-col-textarea d-flex flex-column justify-content-between">
+                        <div class="form-group d-flex flex-column gap-2">
+                            <label class="form-label">Напишите свои вопросы:</label>
+                            <textarea class="form-textarea" placeholder="Вы можете задать несколько вопросов"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit-btn mt-3">Задать вопрос</button>
+                    </div>
+ 
+                </div>
+            </div>
+ 
+            <!-- Навигационная сетка футера -->
+            <div class="row g-4 footer-nav-grid py-4 border-bottom border-secondary">
+ 
+                <!-- Бренд -->
+                <div class="col-12 col-sm-6 col-lg-3 footer-nav-col col-brand">
+                    <div class="footer-logo mb-3">
+                        <span class="logo-sub d-block">online</span>
+                        <span class="logo-main d-block">Образование</span>
+                    </div>
+                    <p class="footer-brand-desc">Единая приёмная комиссия вузов и колледжей по дистанционным программам</p>
+                    <a href="#" class="footer-privacy-link">Политика конфиденциальности</a>
+                </div>
+ 
+                <!-- Навигация 1 -->
+                <div class="col-6 col-sm-4 col-lg-2 footer-nav-col">
+                    <ul class="footer-links-list">
+                        <li><a href="#">Направления</a></li>
+                        <li><a href="#">Вузы</a></li>
+                        <li><a href="#">Колледжи</a></li>
+                        <li><a href="#">Профессии</a></li>
+                    </ul>
+                </div>
+ 
+                <!-- Навигация 2 -->
+                <div class="col-6 col-sm-4 col-lg-2 footer-nav-col">
+                    <ul class="footer-links-list">
+                        <li><a href="#">Как поступить</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Вопрос-ответ</a></li>
+                        <li><a href="#">Полезные статьи</a></li>
+                    </ul>
+                </div>
+ 
+                <!-- Навигация 3 -->
+                <div class="col-6 col-sm-4 col-lg-2 footer-nav-col">
+                    <ul class="footer-links-list">
+                        <li><a href="#">Партнёрам</a></li>
+                        <li><a href="#">Шансы по ЕГЭ</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Подать документы</a></li>
+                    </ul>
+                </div>
+ 
+                <!-- Контакты -->
+                <div class="col-6 col-sm-6 col-lg-3 footer-nav-col col-contacts">
+                    <a href="tel:+79023113664" class="footer-phone d-block mb-4">+7 (902) 311 36 64</a>
+                    <div class="footer-workhours mb-3">
+                        <p class="workhours-title">Рабочее время:</p>
+                        <p class="workhours-time">Пн — Пт с 9.00 до 19.00</p>
+                    </div>
+                    <div class="footer-socials d-flex gap-3">
+                        <a href="https://vk.com/" class="social-icon icon-vk" aria-label="Вконтакте">
+                            <img src="icon/VK.png" alt="Вконтакте">
+                        </a>
+                        <a href="https://instagram.com/" class="social-icon icon-ig" aria-label="Instagram">
+                            <img src="icon/Instagram.png" alt="Instagram">
+                        </a>
+                        <a href="https://wa.me/" class="social-icon icon-wa" aria-label="WhatsApp">
+                            <img src="icon/WhatsApp.png" alt="WhatsApp">
+                        </a>
+                    </div>
+                </div>
+ 
+            </div>
+ 
+            <!-- Самый низ -->
+            <div class="footer-bottom text-center py-4">
+                <a href="#" class="footer-match-btn d-inline-flex align-items-center gap-2">
+                    Подобрать обучение <span class="green-dot"></span>
+                </a>
+            </div>
+ 
+        </div>
+    </footer>
+ 
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

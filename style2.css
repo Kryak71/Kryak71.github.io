@@ -1,0 +1,1189 @@
+/* ==========================================================================
+   1. ОБЩИЕ СБРОСЫ И БАЗОВЫЕ СТИЛИ
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* ==========================================================================
+   2. ШАПКА САЙТА (HEADER)
+   ========================================================================== */
+.header {
+    padding-top: 20px;
+    padding-bottom: 0;
+}
+
+.logo img {
+    max-height: 40px;
+    width: auto;
+    display: block;
+}
+
+.social-item img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.avatar-container {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.user-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.phone-link {
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+    white-space: nowrap;
+}
+
+.btn-submit {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.nav-tag {
+    background-color: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.nav-tag:hover {
+    background-color: #e0e0e0;
+}
+
+.nav-tag-more {
+    background-color: #e0e0e0;
+}
+
+/* ==========================================================================
+   3. ГЛАВНЫЙ ЭКРАН (HERO SECTION)
+   ========================================================================== */
+.hero-banner {
+    background: radial-gradient(circle at top right, #cce0ff, #fbeae8, #e5ebf4);
+    padding: 40px;
+    border-radius: 4px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 400px;
+}
+
+.share-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.share-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #333;
+    max-width: 450px;
+    line-height: 1.5;
+    margin-bottom: auto;
+}
+
+.hero-features {
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+    margin-top: 20px;
+}
+
+.city-photo-wrapper {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.city-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   4. ЧЕРНАЯ КАРТОЧКА С ФОРМОЙ (КВИЗ)
+   ========================================================================== */
+.hero-form-card {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 4px;
+}
+
+.step-line {
+    flex: 1;
+    height: 2px;
+    background-color: #222222;
+    border-radius: 2px;
+}
+
+.step-line.active {
+    background-color: #ffffff;
+}
+
+.form-header h2 {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+}
+
+.form-steps {
+    color: #555555;
+    font-size: 13px;
+}
+
+.form-question {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.option-btn {
+    background: none;
+    border: 1px solid #222222;
+    color: #888888;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.option-btn:hover {
+    border-color: #555555;
+    color: #ffffff;
+}
+
+.form-submit-btn {
+    width: 100%;
+    background-color: #222;
+    color: #555;
+    border: none;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: not-allowed;
+}
+
+/* ==========================================================================
+   5. БЛОК ВУЗОВ-ПАРТНЕРОВ (PARTNERS)
+   ========================================================================== */
+.partners-section {
+    border-top: 1px solid #f0f0f0;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 40px 0;
+}
+
+.partner-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.partner-item img {
+    max-width: 100%;
+    height: auto;
+    max-height: 45px;
+    display: block;
+    filter: grayscale(100%);
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.partner-item img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* ==========================================================================
+   6. БЛОК НАПРАВЛЕНИЯ (DIRECTIONS)
+   ========================================================================== */
+.directions-main-title {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    margin-bottom: 30px;
+}
+
+.directions-tabs {
+    border-bottom: 1px solid #eaeaea;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #b8b8b8;
+    padding-bottom: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.tab-btn.active {
+    color: #000000;
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #000000;
+}
+
+.tab-count {
+    font-size: 11px;
+    font-weight: normal;
+    color: #a0a0a0;
+    position: relative;
+    top: -8px;
+    margin-left: 2px;
+}
+
+/* Карточки направлений */
+.direction-card {
+    border-radius: 4px;
+    padding: 30px 25px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.card-features {
+    list-style: none;
+    padding: 0;
+}
+
+.card-features li {
+    font-size: 13px;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    align-items: flex-end;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.consultation-badge {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #222222;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.consultation-badge:hover {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.direction-icon {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    max-height: 120px;
+    max-width: 120px;
+    width: auto;
+    object-fit: contain;
+}
+
+.card-tourism   { background: linear-gradient(135deg, #d3e5f4 0%, #e2e8f7 50%, #eae3f1 100%); }
+.card-law       { background: linear-gradient(135deg, #fbe8cc 0%, #f1ecd5 60%, #e4edd9 100%); }
+.card-economics { background: linear-gradient(135deg, #e0f5e5 0%, #f7ebd7 60%, #f5dbd7 100%); }
+.card-journalism{ background: linear-gradient(135deg, #e3e6f3 0%, #eae0ec 60%, #ebdbe9 100%); }
+.card-optics    { background: linear-gradient(135deg, #daf3f8 0%, #ceeef2 50%, #c4e4eb 100%); }
+.card-pr        { background: linear-gradient(135deg, #ebdcd0 0%, #e2dedf 50%, #dbdef3 100%); }
+
+.load-more-directions {
+    background: none;
+    border: 1px solid #e2e2e2;
+    padding: 18px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #000000;
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.load-more-directions:hover {
+    background-color: #fafdff;
+    border-color: #b0b0b0;
+}
+
+/* ==========================================================================
+   7. БЛОК ДИПЛОМА (DIPLOMA)
+   ========================================================================== */
+.diploma-section {
+    padding: 80px 0;
+}
+
+.diploma-title {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #000000;
+}
+
+.diploma-description {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    max-width: 480px;
+}
+
+.diploma-tabs {
+    border-bottom: 1px solid #eaeaea;
+    align-self: flex-start;
+}
+
+.diploma-tab-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #b8b8b8;
+    padding-bottom: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.diploma-tab-btn.active {
+    color: #000000;
+}
+
+.diploma-tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #000000;
+}
+
+.diploma-img {
+    border-radius: 4px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* ==========================================================================
+   8. БЛОК ОТЗЫВОВ (REVIEWS SLIDER - PURE CSS)
+   ========================================================================== */
+.reviews-section {
+    padding: 0 0 60px 0;
+}
+
+.slider-state-input {
+    display: none;
+}
+
+.reviews-title {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    color: #000000;
+}
+
+.custom-slider-controls {
+    display: flex;
+    align-items: center;
+    width: 240px;
+    height: 40px;
+    position: relative;
+}
+
+.arrows-set {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+}
+
+.custom-arrow-btn {
+    font-size: 20px;
+    color: #000000;
+    cursor: pointer;
+    padding: 5px;
+    user-select: none;
+    transition: transform 0.1s ease;
+}
+
+.custom-arrow-btn:active {
+    transform: scale(0.85);
+}
+
+.slider-progress-container {
+    flex: 1;
+    margin: 0 15px;
+    height: 2px;
+    background-color: #eaeaea;
+    position: relative;
+    border-radius: 2px;
+}
+
+.slider-progress-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 25%;
+    background-color: #000000;
+    border-radius: 2px;
+    transition: left 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Логика переключения CSS-слайдера */
+#rev-1:checked ~ .reviews-header .set-1 { display: flex; }
+#rev-2:checked ~ .reviews-header .set-2 { display: flex; }
+#rev-3:checked ~ .reviews-header .set-3 { display: flex; }
+#rev-4:checked ~ .reviews-header .set-4 { display: flex; }
+
+#rev-1:checked ~ .reviews-header .slider-progress-line { left: 0%; }
+#rev-2:checked ~ .reviews-header .slider-progress-line { left: 25%; }
+#rev-3:checked ~ .reviews-header .slider-progress-line { left: 50%; }
+#rev-4:checked ~ .reviews-header .slider-progress-line { left: 75%; }
+
+#rev-1:checked ~ .reviews-slider-viewport .reviews-slider-track {
+    transform: translateX(0);
+}
+#rev-2:checked ~ .reviews-slider-viewport .reviews-slider-track {
+    transform: translateX(calc(-1 * ((100% - 40px) / 3 + 20px)));
+}
+#rev-3:checked ~ .reviews-slider-viewport .reviews-slider-track {
+    transform: translateX(calc(-2 * ((100% - 40px) / 3 + 20px)));
+}
+#rev-4:checked ~ .reviews-slider-viewport .reviews-slider-track {
+    transform: translateX(calc(-3 * ((100% - 40px) / 3 + 20px)));
+}
+
+.reviews-slider-viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.reviews-slider-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform;
+}
+
+.review-card {
+    flex: 0 0 calc((100% - 40px) / 3);
+    display: flex;
+    flex-direction: column;
+}
+
+.review-bubble {
+    background-color: #f5f5f5;
+    padding: 30px 25px;
+    border-radius: 4px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.review-bubble p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+.author-avatar-block {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #e0e0e0;
+    flex-shrink: 0;
+}
+
+.author-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    text-indent: -9999px;
+}
+
+.vk-mini-icon {
+    position: absolute;
+    bottom: -1px;
+    right: -1px;
+    width: 14px;
+    height: 14px;
+    background-color: #0077ff;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+}
+
+.author-meta h4 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 2px;
+}
+
+.author-meta p {
+    font-size: 12px;
+    color: #888888;
+}
+
+.vk-write-btn {
+    align-self: flex-start;
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #000000;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.vk-write-btn:hover {
+    background-color: #fafafa;
+    border-color: #b8b8b8;
+}
+
+/* ==========================================================================
+   9. БЛОК ПОСТУПЛЕНИЯ (ADMISSIONS)
+   ========================================================================== */
+.admissions-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.admissions-title {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.admissions-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+.admissions-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.admissions-btn:hover {
+    background-color: #f5f5f5;
+    border-color: #d0d0d0;
+}
+
+.admissions-image {
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ==========================================================================
+   10. БЛОК УДОБСТВА ОБУЧЕНИЯ (FLEXIBILITY)
+   ========================================================================== */
+.flexibility-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.flexibility-image {
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.flexibility-title {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.flexibility-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* ==========================================================================
+   11. БЛОК ВОПРОС-ОТВЕТ (FAQ ACCORDION)
+   ========================================================================== */
+.faq-section {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 100px 0;
+}
+
+.faq-header {
+    border-bottom: 1px solid #222222;
+    padding-bottom: 35px;
+}
+
+.faq-title {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.faq-subtitle {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666666;
+}
+
+.faq-item {
+    border-bottom: 1px solid #222222;
+}
+
+.faq-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0;
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+}
+
+.faq-summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    padding-right: 40px;
+}
+
+.faq-icon {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.faq-icon::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: 0;
+    width: 18px;
+    height: 2px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+}
+
+.faq-icon::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 8px;
+    width: 2px;
+    height: 18px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+}
+
+details[open] .faq-icon::after {
+    transform: rotate(90deg);
+    opacity: 0;
+}
+
+.faq-content {
+    padding-bottom: 35px;
+    max-width: 85%;
+}
+
+.faq-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #aaaaaa;
+}
+
+/* ==========================================================================
+   12. СТИЛИ ФУТЕРА И КАРТОЧКИ ОБРАТНОЙ СВЯЗИ (FOOTER)
+   ========================================================================== */
+.site-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 0 30px 0;
+    margin-top: 100px;
+}
+
+.footer-container {
+    position: relative;
+}
+
+/* Белая карточка обратной связи */
+.footer-form-card {
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 0;
+    padding: 50px;
+    margin-top: -120px;
+    margin-bottom: 80px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.form-card-title {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.form-card-subtitle {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.manager-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.manager-text {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #888888;
+    max-width: 160px;
+    margin: 0;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #000000;
+}
+
+.form-input,
+.form-textarea {
+    background-color: #f4f4f4;
+    border: none;
+    border-radius: 4px;
+    padding: 16px;
+    font-size: 15px;
+    color: #000000;
+    width: 100%;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #aaaaaa;
+}
+
+.form-textarea {
+    height: 124px;
+    resize: none;
+}
+
+.form-agreement {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #aaaaaa;
+}
+
+.form-agreement-link {
+    color: #aaaaaa;
+    text-decoration: underline;
+}
+
+.form-agreement-link:hover {
+    color: #000000;
+}
+
+/* Кнопка «Задать вопрос» в футере */
+.form-col-textarea .form-submit-btn {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 18px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 100%;
+    text-align: center;
+}
+
+.form-col-textarea .form-submit-btn:hover {
+    background-color: #222222;
+}
+
+/* Навигационная сетка футера */
+.footer-nav-grid {
+    padding-bottom: 60px;
+}
+
+.footer-logo {
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.logo-sub {
+    font-size: 11px;
+    color: #666666;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.logo-main {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.footer-brand-desc {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 25px;
+}
+
+.footer-privacy-link {
+    font-size: 13px;
+    color: #666666;
+    text-decoration: underline;
+}
+
+.footer-privacy-link:hover {
+    color: #ffffff;
+}
+
+.footer-links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links-list li {
+    margin-bottom: 15px;
+}
+
+.footer-links-list a {
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-links-list a:hover {
+    color: #aaaaaa;
+}
+
+.footer-phone {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.footer-workhours {
+    margin-bottom: 25px;
+}
+
+.workhours-title {
+    font-size: 13px;
+    color: #444444;
+    margin-bottom: 4px;
+}
+
+.workhours-time {
+    font-size: 13px;
+    color: #ffffff;
+}
+
+/* Иконки соцсетей */
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.social-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Самый низ сайта */
+.footer-bottom {
+    padding: 40px 0 10px 0;
+    text-align: center;
+}
+
+.footer-match-btn {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.green-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #25d366;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 10px #25d366;
+}
+
+/* ==========================================================================
+   13. АДАПТИВНАЯ ВЕРСТКА (Bootstrap брейкпойнты дублируются здесь
+       только для компонентов, не покрытых Bootstrap-сеткой)
+   ========================================================================== */
+
+/* Планшеты (md, до 992px) */
+@media (max-width: 991.98px) {
+    .hero-title {
+        font-size: 34px;
+    }
+
+    /* Слайдер: 2 карточки */
+    .review-card {
+        flex: 0 0 calc((100% - 20px) / 2);
+    }
+    #rev-2:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-1 * (50% + 10px)));
+    }
+    #rev-3:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-2 * (50% + 10px)));
+    }
+    #rev-4:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-3 * (50% + 10px)));
+    }
+
+    .diploma-tabs {
+        align-self: center;
+    }
+
+    .footer-form-card {
+        padding: 30px 20px;
+        margin-top: -60px;
+        margin-bottom: 40px;
+    }
+}
+
+/* Мобильные (sm, до 768px) */
+@media (max-width: 767.98px) {
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .hero-banner {
+        padding: 25px 20px;
+        min-height: auto;
+    }
+
+    .city-photo-wrapper {
+        position: static;
+        margin-top: 20px;
+        width: 90px;
+        height: 90px;
+    }
+
+    .directions-main-title {
+        font-size: 28px;
+    }
+
+    .directions-tabs {
+        overflow-x: auto;
+        padding-bottom: 8px;
+        gap: 15px;
+    }
+
+    .tab-btn {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    /* Слайдер: 1 карточка */
+    .reviews-title {
+        font-size: 28px;
+    }
+    .reviews-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .review-card {
+        flex: 0 0 100%;
+    }
+    #rev-2:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-1 * (100% + 20px)));
+    }
+    #rev-3:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-2 * (100% + 20px)));
+    }
+    #rev-4:checked ~ .reviews-slider-viewport .reviews-slider-track {
+        transform: translateX(calc(-3 * (100% + 20px)));
+    }
+
+    .review-bubble {
+        min-height: auto;
+        padding: 24px 20px;
+    }
+
+    .faq-title {
+        font-size: 32px;
+    }
+    .faq-subtitle {
+        text-align: left;
+    }
+    .faq-question {
+        font-size: 16px;
+    }
+    .faq-content {
+        max-width: 100%;
+    }
+
+    .footer-form-card {
+        padding: 30px 20px;
+        margin-top: -50px;
+        margin-bottom: 40px;
+    }
+}
